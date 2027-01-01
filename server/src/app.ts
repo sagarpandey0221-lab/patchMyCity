@@ -7,7 +7,7 @@ import path from 'path';
 import { ENV } from './config/env.js';
 import { apiRouter } from './routes/api.js';
 
-export const app = express();
+ const app = express();
 
 // Security Headers
 app.use(
@@ -98,3 +98,6 @@ app.use((err: any, req: Request, res: Response, next: NextFunction) => {
     },
   });
 });
+
+
+export default app;
